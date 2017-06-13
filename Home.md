@@ -1,1 +1,1 @@
-Welcome to the febase wiki!
+# Заготовка для сборки верстки.
